@@ -69,7 +69,7 @@
     "@typescript-eslint/eslint-plugin": "^5.19.0",
     "@typescript-eslint/parser": "5.62.0",
     "brotli-size": "^4.0.0",
-    "commitizen": "^4.2.4",
+    "commitizen": "^5.0.2",
     "cz-conventional-changelog": "^3.3.0",
     "eslint": "^8.13.0",
     "eslint-config-adjunct": "^4.11.1",
